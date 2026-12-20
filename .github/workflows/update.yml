@@ -11,7 +11,7 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
-    if: github.event_name != 'schedule' || github.repository == 's1248/factorio-docker'
+    if: github.event_name != 'schedule' || github.repository == 's1248/factorio-server'
     outputs:
       sha: ${{ steps.update.outputs.sha }}
 
