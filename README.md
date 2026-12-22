@@ -7,7 +7,6 @@
 
 <!-- start autogeneration tags -->
 * `latest, 2.1.28`
-* `2, 2.1, 2.1.25, stable, stable-2.1.25`
 <!-- end autogeneration tags -->
 
 ## Tag descriptions
